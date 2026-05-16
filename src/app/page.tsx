@@ -62,35 +62,35 @@ export default function LandingPage() {
           handle: "@elena_v",
           testimonial: "Deja made our dream a reality. Her warmth and expertise made the entire luxury home-buying experience seamless.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-real-estate-agent-working_23-2150322086.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-real-estate-agent-working_23-2150322086.jpg?_wi=1",
         },
         {
           name: "Marcus S.",
           handle: "@marcus_s",
           testimonial: "A truly premium service. Deja goes beyond the transactional, focusing on what makes a house a home.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/positive-confident-businesswoman-wearing-formal-suit-standing-with-arms-folded_74855-10328.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/positive-confident-businesswoman-wearing-formal-suit-standing-with-arms-folded_74855-10328.jpg?_wi=1",
         },
         {
           name: "Sarah P.",
           handle: "@sarah_p",
           testimonial: "Professional, elegant, and deeply personal. I wouldn't trust anyone else with my real estate journey.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-successful-businessman-posing-outside_74855-2003.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-successful-businessman-posing-outside_74855-2003.jpg?_wi=1",
         },
         {
           name: "David L.",
           handle: "@david_l",
           testimonial: "Exceptional market knowledge and a keen eye for detail. A class act.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/confident-african-american-businessman-black-classic-jacket-isolated-dark-background_613910-17869.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/confident-african-american-businessman-black-classic-jacket-isolated-dark-background_613910-17869.jpg?_wi=1",
         },
         {
           name: "Sophia R.",
           handle: "@sophia_r",
           testimonial: "The best decision I made for my property acquisition. Flawless communication.",
           rating: 5,
-          imageSrc: "http://img.b2bpic.net/free-photo/sensual-blond-female-dressed-purple-jacket-isolated-dark-grey-background_613910-141.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/sensual-blond-female-dressed-purple-jacket-isolated-dark-grey-background_613910-141.jpg?_wi=1",
         },
       ]}
       buttons={[
@@ -225,27 +225,27 @@ export default function LandingPage() {
         {
           id: "1",
           name: "James V.",
-          imageSrc: "http://img.b2bpic.net/free-photo/front-view-real-estate-agent-working_23-2150322086.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/front-view-real-estate-agent-working_23-2150322086.jpg?_wi=2",
         },
         {
           id: "2",
           name: "Elena V.",
-          imageSrc: "http://img.b2bpic.net/free-photo/positive-confident-businesswoman-wearing-formal-suit-standing-with-arms-folded_74855-10328.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/positive-confident-businesswoman-wearing-formal-suit-standing-with-arms-folded_74855-10328.jpg?_wi=2",
         },
         {
           id: "3",
           name: "Marcus S.",
-          imageSrc: "http://img.b2bpic.net/free-photo/happy-successful-businessman-posing-outside_74855-2003.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/happy-successful-businessman-posing-outside_74855-2003.jpg?_wi=2",
         },
         {
           id: "4",
           name: "Sarah P.",
-          imageSrc: "http://img.b2bpic.net/free-photo/confident-african-american-businessman-black-classic-jacket-isolated-dark-background_613910-17869.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/confident-african-american-businessman-black-classic-jacket-isolated-dark-background_613910-17869.jpg?_wi=2",
         },
         {
           id: "5",
           name: "David L.",
-          imageSrc: "http://img.b2bpic.net/free-photo/sensual-blond-female-dressed-purple-jacket-isolated-dark-grey-background_613910-141.jpg",
+          imageSrc: "http://img.b2bpic.net/free-photo/sensual-blond-female-dressed-purple-jacket-isolated-dark-grey-background_613910-141.jpg?_wi=2",
         },
       ]}
       cardTitle="Client Experiences"
